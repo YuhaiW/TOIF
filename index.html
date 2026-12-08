@@ -115,6 +115,40 @@
   </script>
 
   <style>
+    /* Conference label uses the same logo mark as the TOIF poster. */
+    .conference-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      max-width: 100%;
+      margin-bottom: 1.5rem;
+      padding: 0.35rem 1rem 0.35rem 0.6rem;
+      border: 1px solid #cbdff0;
+      border-radius: 999px;
+      background: #f5faff;
+      color: #1e4e79;
+      font-size: 1rem;
+      font-weight: 700;
+      line-height: 1.25;
+      text-decoration: none;
+    }
+    .conference-label:hover {
+      border-color: #8cb4d8;
+      background: #eaf4fc;
+      color: #173d60;
+    }
+    .conference-label:focus-visible {
+      outline: 3px solid #2563eb;
+      outline-offset: 4px;
+    }
+    .conference-label img {
+      width: 44px;
+      height: 42.7px;
+      flex-shrink: 0;
+      object-fit: cover;
+      object-position: left center;
+    }
+
     /* Teaser image caption */
     .teaser-caption {
       font-size: 0.95rem;
@@ -200,6 +234,13 @@
       <div class="container is-max-desktop">
         <div class="columns is-centered">
           <div class="column has-text-centered">
+
+            <a class="conference-label" href="https://2026.ieee-humanoids.org/"
+               target="_blank" rel="noopener noreferrer"
+               aria-label="Humanoids 2026 conference website (opens in a new tab)">
+              <img src="static/images/humanoids-logo.png" width="44" height="43" alt="">
+              <span>Humanoids 2026</span>
+            </a>
 
             <h1 class="title is-1 publication-title">
               Thinking on Its Feet: Terrain-Aware Hierarchical Control with Proprioceptive Feedback for Humanoid Navigation
